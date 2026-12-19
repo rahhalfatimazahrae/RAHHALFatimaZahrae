@@ -42,19 +42,20 @@
 
 </div>
 
-### Selected work
+
+### Selected Work
 
 **[Credit Risk Prediction](https://github.com/rahhalfatimazahrae/credit-risk-prediction)**  
-Machine learning for credit-risk classification, with cross-validation and threshold selection based on the cost of errors.
+Credit risk classification using machine learning, model comparison and cost-sensitive threshold optimization.
 
 **[Motor Insurance Pricing](https://github.com/rahhalfatimazahrae/Insurance_Claims_Pricing)**  
-Frequency–severity modeling to explore claim frequency, claim costs and pure premium estimation.
+Frequency and severity modeling to estimate motor insurance claim costs and pure premiums.
 
 **[S&P 500 Forecasting with LSTM](https://github.com/rahhalfatimazahrae/S-P500-Monthly-Returns-Prediction-LSTM)**  
-A multivariate time-series project and interactive application for monthly return forecasting.
+Monthly return forecasting using deep learning, with an interactive Streamlit application.
 
-**Fraud Detection & Health Insurance Analytics**  
-Projects exploring imbalanced classification, healthcare data preparation and insurance risk modeling.
+**[Extreme Value Theory – Actuarial Risk](https://github.com/rahhalfatimazahrae/TVE-Actuariat)**  
+Application of Peaks Over Threshold (POT) to model extreme insurance claims and analyze tail risk.
 
 ### Beyond the code
 
