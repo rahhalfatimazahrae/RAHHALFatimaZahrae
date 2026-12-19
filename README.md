@@ -1,16 +1,75 @@
-## Hi there 👋
+<!-- Profile README -->
 
-<!--
-**rahhalfatimazahrae/RAHHALFatimaZahrae** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Hey, I'm Fatima Zahrae 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Data Science · Actuarial Science · Machine Learning
+
+*I turn data into insights and build models to better understand risk.*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fatima-zahrae-rahhal/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rahhalfatimazahrae)
+
+</div>
+
+---
+
+### A little about me
+
+- 🎓 Master's student in **Data Science & Actuarial Science** at Université Hassan 1er.
+- 🔎 Interested in **predictive analytics, machine learning, insurance and financial risk**.
+- 🧩 I enjoy the full process: preparing data, exploring patterns, building models and explaining results.
+- 💼 Looking for a **5–6 month end-of-studies internship (PFE) starting in 2027**.
+
+### Things I like working with
+
+| Data & programming | Modeling | Data platforms & BI |
+|:--|:--|:--|
+| Python · SQL · Pandas · NumPy | Scikit-learn · TensorFlow · Keras | Power BI · Metabase |
+| Data cleaning · EDA | Classification · Regression · Time series | Spark · PySpark · Airflow |
+| MySQL · SQL Server | Model evaluation · Risk analysis | ETL · Data Warehousing · Docker |
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+</div>
+
+### Selected work
+
+**[Credit Risk Prediction](https://github.com/rahhalfatimazahrae/credit-risk-prediction)**  
+Machine learning for credit-risk classification, with cross-validation and threshold selection based on the cost of errors.
+
+**[Motor Insurance Pricing](https://github.com/rahhalfatimazahrae/Insurance_Claims_Pricing)**  
+Frequency–severity modeling to explore claim frequency, claim costs and pure premium estimation.
+
+**[S&P 500 Forecasting with LSTM](https://github.com/rahhalfatimazahrae/S-P500-Monthly-Returns-Prediction-LSTM)**  
+A multivariate time-series project and interactive application for monthly return forecasting.
+
+**Fraud Detection & Health Insurance Analytics**  
+Projects exploring imbalanced classification, healthcare data preparation and insurance risk modeling.
+
+### Beyond the code
+
+Currently strengthening my skills in deep learning, time-series analysis and data engineering.  
+I value clear explanations, reproducible work and models whose limitations are understood—not just their scores.
+
+---
+
+<div align="center">
+
+### Let's connect
+
+📫 **Email:** rahhalfatimazahrae@gmail.com  
+💼 **LinkedIn:** [fatima-zahrae-rahhal](https://www.linkedin.com/in/fatima-zahrae-rahhal/)
+
+*Curious by nature. Actuarial by perspective. Data-driven by passion.*
+
+</div>
